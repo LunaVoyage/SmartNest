@@ -1,0 +1,33 @@
+
+# SmartNest
+
+> SmartNest is a smart home website showcasing connected devices, home automation programs, and smart living solutions.
+
+## About
+
+SmartNest presents ways to make everyday living smarter, simpler, and safer through connected home technology.
+
+The website is available in English and Turkish.
+
+## Website Pages
+
+- [Home](https://YOUR-DOMAIN.vercel.app/): Introduction to SmartNest and its main features.
+- [Smart Devices](https://YOUR-DOMAIN.vercel.app/devices.html): Information about smart lighting, climate control, security, and smart appliances.
+- [Smart Programs](https://YOUR-DOMAIN.vercel.app/programs.html): Examples of morning routines, away mode, and nighttime automation.
+- [Contact](https://YOUR-DOMAIN.vercel.app/contact.html): Contact form for questions, feedback, and inquiries.
+
+## Languages
+
+- English
+- Turkish
+
+## Technology
+
+- HTML
+- CSS
+- JavaScript
+- Responsive web design
+
+## Important Notes
+
+SmartNest is a website project demonstrating smart home concepts. Device and automation descriptions are informational.
