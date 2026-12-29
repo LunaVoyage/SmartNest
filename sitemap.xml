@@ -3,19 +3,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://YOUR-DOMAIN.vercel.app/</loc>
+    <loc>https://smartnest-lemon.vercel.app/</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-DOMAIN.vercel.app/devices.html</loc>
+    <loc>https://smartnest-lemon.vercel.app/devices.html</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-DOMAIN.vercel.app/programs.html</loc>
+    <loc>https://smartnest-lemon.vercel.app/programs.html</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-DOMAIN.vercel.app/contact.html</loc>
+    <loc>https://smartnest-lemon.vercel.app/contact.html</loc>
   </url>
 
 </urlset>

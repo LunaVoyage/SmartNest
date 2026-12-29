@@ -1,6 +1,8 @@
 
 # SmartNest
 
+**Live Website:** [https://smartnest-lemon.vercel.app/](https://smartnest-lemon.vercel.app/)
+
 SmartNest is a responsive smart home website designed to showcase connected devices and home automation solutions.
 
 The project focuses on making everyday living smarter, simpler, and safer through modern smart home technology.
@@ -88,6 +90,14 @@ The EmailJS browser integration is configured in the project JavaScript. A valid
 
 ## Deployment
 
-The website is planned for deployment using Vercel.
+SmartNest is deployed using [Vercel](https://vercel.com/).
 
-The public website URL will be added after deployment.
+**Live Website:** https://smartnest-lemon.vercel.app/
+
+The website is automatically redeployed through Vercel whenever changes are pushed to the connected GitHub repository.
+
+## Repository
+
+The source code is hosted on GitHub.
+
+**GitHub Repository:** https://github.com/LunaVoyage/SmartNest

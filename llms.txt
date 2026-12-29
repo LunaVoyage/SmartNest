@@ -11,10 +11,10 @@ The website is available in English and Turkish.
 
 ## Website Pages
 
-- [Home](https://YOUR-DOMAIN.vercel.app/): Introduction to SmartNest and its main features.
-- [Smart Devices](https://YOUR-DOMAIN.vercel.app/devices.html): Information about smart lighting, climate control, security, and smart appliances.
-- [Smart Programs](https://YOUR-DOMAIN.vercel.app/programs.html): Examples of morning routines, away mode, and nighttime automation.
-- [Contact](https://YOUR-DOMAIN.vercel.app/contact.html): Contact form for questions, feedback, and inquiries.
+- [Home](https://smartnest-lemon.vercel.app/): Introduction to SmartNest and its main features.
+- [Smart Devices](https://smartnest-lemon.vercel.app/devices.html): Information about smart lighting, climate control, security, and smart appliances.
+- [Smart Programs](https://smartnest-lemon.vercel.app/programs.html): Examples of morning routines, away mode, and nighttime automation.
+- [Contact](https://smartnest-lemon.vercel.app/contact.html): Contact form for questions, feedback, and inquiries.
 
 ## Languages
 
